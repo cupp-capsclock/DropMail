@@ -1,0 +1,35 @@
+DROPMAIL PROPRIETARY LICENSE
+
+Product Name : DropMail
+Developer    : MkdirCup
+Copyright    : © 2026 MkdirCup. All rights reserved.
+License Type : Proprietary License
+
+1. KEPEMILIKAN
+   Seluruh hak cipta atas source code, desain, logo, dan aset DropMail dimiliki oleh
+   MkdirCup atau pemegang hak yang sah. Lisensi ini tidak memindahkan kepemilikan apa pun.
+
+2. LARANGAN
+   Tanpa izin tertulis dari MkdirCup, dilarang:
+   a. menjual ulang aplikasi DropMail, seluruhnya maupun sebagian;
+   b. mendistribusikan ulang source code DropMail;
+   c. menghapus atau mengganti atribusi dan pemberitahuan hak cipta;
+   d. mengklaim DropMail sebagai produk buatan pihak lain.
+
+3. PENGGUNAAN, MODIFIKASI, DAN DISTRIBUSI
+   Setiap penggunaan, modifikasi, dan distribusi harus memperoleh izin sesuai ketentuan
+   pemilik. Izin hanya berlaku jika diberikan secara tertulis oleh MkdirCup.
+
+4. KOMPONEN PIHAK KETIGA
+   Pustaka open-source yang dipakai (mis. React, Express) tetap tunduk pada lisensi
+   masing-masing. Kredit penulis scraper (lihat header berkas
+   server/services/julzScraper.js) tidak boleh dihapus.
+
+5. TANPA JAMINAN
+   Perangkat lunak disediakan "APA ADANYA" tanpa jaminan apa pun, tersurat maupun
+   tersirat. MkdirCup tidak bertanggung jawab atas kerugian yang timbul dari penggunaannya.
+
+6. PENGAKHIRAN
+   Pelanggaran terhadap ketentuan ini mengakhiri seluruh hak penggunaan secara otomatis.
+
+© 2026 MkdirCup. All rights reserved.
